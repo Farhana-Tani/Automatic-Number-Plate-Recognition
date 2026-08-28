@@ -39,13 +39,6 @@ The stages produce:
 2. `test_interpolated.csv`: bounding boxes filled between observed frames.
 3. `out.mp4`: annotated video with vehicle boxes, plate boxes, and the best OCR result for each tracked vehicle.
 
-## Troubleshooting
-
-- `ModuleNotFoundError`: activate the project virtual environment or run the explicit `venv` Python command above, then reinstall the requirements.
-- `SORT tracker is missing`: add the `sort` package files to the project. SORT is a local dependency and is intentionally not fetched automatically.
-- `model not found` or `input video not found`: check the required file names and paths.
-- EasyOCR may download its language model the first time it runs; internet access may be required for that first run.
-
 ## Project files
 
 - `main.py`: detection, tracking, OCR, and CSV generation.
